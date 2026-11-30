@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Tarjetas Modernas con Flex</title>
+    </head>
+    <body>
+        <header>
+            <h1>Práctica Flexbox: Tarjetas Promocionales</h1>
+            <h2>Apartado 1: estructura y contenedor en fila</h2>
+        </header>
+        <main>
+            <section class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>🛍️</p>
+                    </div>
+                    <h3>Ahorra un 2% en tus compras online</h3>
+                    <p>Y 1% de cashback en Bizum con tu nómina. Más info</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>📱</p>
+                    </div>
+                    <h3>Descárgate la app</h3>
+                    <p>Descubre sus novedades y haz tu día más fácil</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>🪙</p>
+                    </div>
+                    <h3>Entra al universo crypto</h3>
+                    <p>Ver riesgos de esta inversión</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>🗺️</p>
+                    </div>
+                    <h3>Da la vuelta al mundo con descuentos</h3>
+                    <p>Con las tarjetas de crédito Openbank. Más info</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+            </section>
+        </main>
+        <footer>
+        <!-- Pie de página de la web -->
+        </footer>
+    </body>
+    
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            padding: 40px;
+        }
+
+        .contenedor-tarjetas {
+            display: flex;
+            flex-direction: row;
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;;
+        }
+
+        .tarjeta {
+            flex: 1;
+            background-color: #f5f6f8;
+            padding: 28px;
+        }
+
+        /*        PREGUNTAS APARTADO 1        */
+        
+        /*- ¿Tienen las cuatro tarjetas exactamente el mismo ancho aunque sus títulos ocupen una o dos líneas?
+        Sí, al usar el factor de crecimiento proporcional 'flex: 1', todas las tarjetas ocupan el mismo ancho,
+        independientemente de su contenido.
+
+        - ¿Tienen todas la misma altura? ¿Qué valor por defecto de align-items en el padre hace que ocurra esto?
+        Sí, todas las tarjetas tienen la misma altura, la propiedad por defecto que permite esto es 'align-items: stretch'*/
+        
+    </style>
+
+
+</html>
