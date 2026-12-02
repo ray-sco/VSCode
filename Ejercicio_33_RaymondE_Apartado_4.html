@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Tarjetas Modernas con Flex</title>
+    </head>
+    <body>
+        <header>
+            <h1>Práctica Flexbox: Tarjetas Promocionales</h1>
+            <h2>Apartado 4: efecto hover y adaptación a pantalla</h2>
+        </header>
+        <main>
+            <section class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>🛍️</p>
+                    </div>
+                    <h3>Ahorra un 2% en tus compras online</h3>
+                    <p>Y 1% de cashback en Bizum con tu nómina. Más info</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>📱</p>
+                    </div>
+                    <h3>Descárgate la app</h3>
+                    <p>Descubre sus novedades y haz tu día más fácil</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>🪙</p>
+                    </div>
+                    <h3>Entra al universo crypto</h3>
+                    <p>Ver riesgos de esta inversión</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+                <article class="tarjeta">
+                    <div class="icono">
+                        <p>🗺️</p>
+                    </div>
+                    <h3>Da la vuelta al mundo con descuentos</h3>
+                    <p>Con las tarjetas de crédito Openbank. Más info</p>
+                    <a class="flecha" href="#">→</a>
+                </article>
+            </section>
+        </main>
+        <footer>
+        <!-- Pie de página de la web -->
+        </footer>
+    </body>
+    
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            padding: 40px;
+        }
+
+        .contenedor-tarjetas {
+            display: flex;
+            flex-direction: row;
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .tarjeta {
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 240px;
+            background-color: #f5f6f8;
+            padding: 28px;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            min-height: 260px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08)
+        }
+
+        .icono {
+            height: 44px;
+            width: 44px;
+            background-color: white;
+            color: #d81b60;
+            font-size: 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .tarjeta h3 {
+            font-size: 20px;
+            color: #111111;
+            margin-top: 18px;
+            margin-bottom: 10px;
+        }
+
+        .tarjeta {
+            font-size: 14px;
+            color: #333333;
+            line-height: 1.4;
+        }
+
+        .flecha {
+            text-decoration: none;
+            color: #0066b2;
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: auto;
+           align-self: flex-end;
+        }
+
+        /*        PREGUNTAS APARTADO 4        */
+        
+        /*- ¿Qué ocurre ahora al reducir el ancho de la ventana?
+        Al reducir el ancho de la ventana, las cajas de las tarjetas
+        realizan un salto de línea si no caben dentro de la pantalla.
+        
+        - ¿Para qué sirve el valor 240px dentro de flex: 1 1 240px?
+        El valor de 240px define el ancho mínimo que puede de cada tarjeta,
+        de modo que si el ancho de la ventana queda por debajo de ese límite,
+        la tarjeta realiza un salto de línea para poder expandirse */
+        
+    </style>
+
+
+</html>
