@@ -29,7 +29,7 @@
                 <span class="sub-badge">Sin permanencia · Acceso inmediato</span>
             </div>
             <div class="contenedor-bonos">
-                <article class="tarjeta-bono">
+                <article class="tarjeta-bono tarjeta-lector">
                     <div class="tarjeta-top">
                         <div class="icono">
                             <p>📚</p>
@@ -45,7 +45,7 @@
                     </ul>
                     <a class="boton" href="#">Solicitar pase</a>
                 </article>
-                <article class="tarjeta-bono">
+                <article class="tarjeta-bono destacada">
                     <div class="tarjeta-top">
                         <div class="icono">
                             <p>🎨</p>
@@ -63,7 +63,7 @@
                     </ul>
                     <a class="boton" href="#">Unirme al Pase Creador</a>
                 </article>
-                <article class="tarjeta-bono">
+                <article class="tarjeta-bono tarjeta-mecenas">
                     <div class="tarjeta-top">
                         <div class="icono">
                             <p>🏛️</p>
@@ -145,28 +145,120 @@
 
         <section id="guia" class="zona-info">
             <div class="columna-pasos">
-                <h2>Calendario de Talleres</h2>
-                <span class="sub-badge lila">Trimestre de Invierno 2026</span>
+                <h2>Pasos para formalizar tu inscripción</h2>
+                <ol class="lista-pasos">
+                    <li>Consulta el calendario y comprueba las plazas libres.</li>
+                    <li>Elige el bono mensual que mejor se adapte a tu ritmo</li>
+                    <li>Acude a recepción o envía tu solicitud 48 horas antes.</li>
+                    <li>Recoge tu carné digital y accede al aula el primer día.</li>
+                </ol>
+                <div class="aviso-horizontal">
+                    <p>💡 Las bajas o cambios de turno se gestionan sin coste hasta el día 25 de cada mes.</p>
+                </div>
+            </div>
+            <div class="columna-glosario">
+                <h2>Guía rápida de espacios y normas</h2>
+                <dl class="lista-glosario">
+                    <dt>Sala Nube</dt>
+                    <dd>spacio silencioso equipado con proyectores y conexión híbrida para sesiones semipresenciales.
+                    </dd>
+                    <dt>Laboratorio 2</dt>
+                    <dd>Zona técnica con cuarto oscuro y mesas de corte; incluye material básico en la cuota.</dd>
+                    <dt>Política de puntualidad</dt>
+                    <dd>Las plazas reservadas se liberan 10 minutos después del inicio de cada sesión.</dd>
+                </dl>
             </div>
         </section>
-
     </main>
-    <footer>
-        <!-- Pie de página de la web -->
+
+    <footer id="contacto">
+        <p>📍 C/ Alameda 14, Jerez de la Frontera</p>
+        <a href="mailto:" info@ateneosur.es">✉️ info@ateneosur.es</a>
+        <p>Lunes a Viernes · 10:00 a 21:00</p>
     </footer>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        header {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(to bottom, #d7efe6, #e1eff9);
+        }
+
+        nav ul {
+            display: flex;
+            flex-direction: row;
+            list-style: none;
+            gap: 10px;
+        }
+
+        nav a {
+            border-radius: 999px;
+            padding: 9px 18px;
+            text-decoration: none;
+            font-weight: bold;
+            background-color: white;
+        }
+
+        .contenedor-bonos {
+            display: flex;
+            flex-direction: row;
+            align-items: stretch;
+            gap: 24px;
+            min-height: 410px;
+        }
+
+        .tarjeta-lector, .tarjeta-mecenas {
+            flex: 1 1 0;
+            align-self: center;
+
+        }
+
+        .destacada {
+            flex: 2 1 0;
+            align-self: stretch;
+        }
+
+        .tarjeta-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .zona.info {
+            display: flex;
+            flex-direction: row;
+            align-items: stretch;
+            gap: 24px;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .columna-pasos, .columna-glosario {
+            flex: 1 1 0;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .aviso-horizontal {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px;
+        }
+
+        footer {
+            background: linear-gradient(to bottom, #d7efe6, #e1eff9);
+        }
 
     </style>
 </body>
-
-<!--Si queremos personalizar el formato y aspecto visual de nuestro HTML,
-agregaríamos la etiqueta <style> a partir de este punto. Pero en este caso,
-no lo incluiremos-->
-<!--
-╔═══════════════════════╗
-║         STYLE         ║
-╚═══════════════════════╝
--->
 
 </html>
