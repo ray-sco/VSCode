@@ -12,15 +12,15 @@
             <span class="kicker">PROGRAMACIÓN CULTURAL · JEREZ</span>
             <h1>Ateneo Sur — Cultura y Talleres</h1>
             <p>Espacio abierto de creación, lectura y aprendizaje</p>
-            <nav>
-                <ul>
-                    <li><a href="#bonos">Bonos y Pases</a></li>
-                    <li><a href="#programacion">Programación</a></li>
-                    <li><a href="#guia">Cómo participar</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                </ul>
-            </nav>
         </div>
+        <nav>
+            <ul>
+                <li><a href="#bonos">Bonos y Pases</a></li>
+                <li><a href="#programacion">Programación</a></li>
+                <li><a href="#guia">Cómo participar</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
     </header>
     <main>
         <section id="bonos" class="zona-bonos">
@@ -50,7 +50,7 @@
                         <div class="icono">
                             <p>🎨</p>
                         </div>
-                        <span class="nivel destacado-badge">Más elegido</span>
+                        <span class="nivel destacado-badge">★ Más elegido</span>
                     </div>
                     <h3>Pase Creador</h3>
                     <p class="precio">24 €/mes</p>
@@ -148,7 +148,7 @@
                 <h2>Pasos para formalizar tu inscripción</h2>
                 <ol class="lista-pasos">
                     <li>Consulta el calendario y comprueba las plazas libres.</li>
-                    <li>Elige el bono mensual que mejor se adapte a tu ritmo</li>
+                    <li>Elige el bono mensual que mejor se adapte a tu ritmo.</li>
                     <li>Acude a recepción o envía tu solicitud 48 horas antes.</li>
                     <li>Recoge tu carné digital y accede al aula el primer día.</li>
                 </ol>
@@ -160,7 +160,7 @@
                 <h2>Guía rápida de espacios y normas</h2>
                 <dl class="lista-glosario">
                     <dt>Sala Nube</dt>
-                    <dd>spacio silencioso equipado con proyectores y conexión híbrida para sesiones semipresenciales.
+                    <dd>Espacio silencioso equipado con proyectores y conexión híbrida para sesiones semipresenciales.
                     </dd>
                     <dt>Laboratorio 2</dt>
                     <dd>Zona técnica con cuarto oscuro y mesas de corte; incluye material básico en la cuota.</dd>
@@ -173,92 +173,275 @@
 
     <footer id="contacto">
         <p>📍 C/ Alameda 14, Jerez de la Frontera</p>
-        <a href="mailto:" info@ateneosur.es">✉️ info@ateneosur.es</a>
-        <p>Lunes a Viernes · 10:00 a 21:00</p>
+        <p>✉️ <a href="mailto:info@ateneosur.es">info@ateneosur.es</a></p>
+        <p>🕒 Lunes a Viernes · 10:00 a 21:00</p>
     </footer>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        header {
-            display: flex;
-            flex-direction: row;
-            justify-content: space-between;
-            align-items: center;
-            background: linear-gradient(to bottom, #d7efe6, #e1eff9);
-        }
-
-        nav ul {
-            display: flex;
-            flex-direction: row;
-            list-style: none;
-            gap: 10px;
-        }
-
-        nav a {
-            border-radius: 999px;
-            padding: 9px 18px;
-            text-decoration: none;
-            font-weight: bold;
-            background-color: white;
-        }
-
-        .contenedor-bonos {
-            display: flex;
-            flex-direction: row;
-            align-items: stretch;
-            gap: 24px;
-            min-height: 410px;
-        }
-
-        .tarjeta-lector, .tarjeta-mecenas {
-            flex: 1 1 0;
-            align-self: center;
-
-        }
-
-        .destacada {
-            flex: 2 1 0;
-            align-self: stretch;
-        }
-
-        .tarjeta-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .zona.info {
-            display: flex;
-            flex-direction: row;
-            align-items: stretch;
-            gap: 24px;
-            max-width: 1140px;
-            margin: 0 auto;
-        }
-
-        .columna-pasos, .columna-glosario {
-            flex: 1 1 0;
-            min-width: 0;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .aviso-horizontal {
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            gap: 12px;
-        }
-
-        footer {
-            background: linear-gradient(to bottom, #d7efe6, #e1eff9);
-        }
-
-    </style>
 </body>
+
+<style>
+    * {
+        box-sizing: border-box;
+        color: #263238;
+    }
+
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        background: linear-gradient(135deg, #d7efe6 0%, #e1eff9 100%);
+        border-radius: 20px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        gap: 10px;
+        flex-wrap: wrap;
+        padding: 0;
+    }
+
+    nav a {
+        display: inline-block;
+        border-radius: 999px;
+        padding: 9px 18px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: small;
+        background-color: white;
+        transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    nav a:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 28px rgba(38, 50, 56, 0.12);
+    }
+
+    .cabecera-seccion {
+        flex-wrap: wrap;
+    }
+
+    section, header, footer {
+        max-width: 1140px;
+        margin: 10px auto;
+    }
+
+    #bonos {
+        border-radius: 20px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+    }
+
+    .contenedor-bonos {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        gap: 24px;
+        min-height: 410px;
+        flex-wrap: wrap;
+    }
+
+    .zona-bonos {
+        background-color: #f9f1e4;
+    }
+
+    .tarjeta-bono {
+        transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .tarjeta-bono:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 28px rgba(38, 50, 56, 0.12);
+    }
+
+    .tarjeta-lector, .tarjeta-mecenas {
+        flex: 1 1 250px;
+        align-self: center;
+        border-radius: 20px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+        background-color: #ffffff;
+    }
+
+    .tarjeta-lector {
+        border-top: 6px solid #7ab59c;
+    }
+
+    .tarjeta-mecenas {
+        border-top: 6px solid #7da8d6;
+    }
+
+    .boton {
+        display: inline-block;
+        transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .destacada {
+        flex: 2 1 320px;
+        align-self: stretch;
+        background: linear-gradient(180deg, #fde6d2 0%, #fff6ee 100%);
+        border-radius: 20px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+        border-top: 6px solid #d97230;
+    }
+
+    .tarjeta-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .boton:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 28px rgba(38, 50, 56, 0.12);
+    }
+
+    #programacion {
+        border-radius: 20px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+    }
+
+    #guia {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        gap: 24px;
+        max-width: 1140px;
+        margin: 0 auto;
+        border-radius: 20px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+        flex-wrap: wrap;
+    }
+
+    .zona-tabla {
+        background-color: #ede7f8;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        border-radius: 14px;
+        overflow: hidden;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+    }
+
+    .tag {
+        border-radius: 999px;
+        padding: 4px 12px;
+        font-size: 12.5px;
+        font-weight: bold;
+    }
+
+    .tag-presencial {
+        background-color: #daf1e7;
+    }
+
+    .tag-semi {
+        background-color: #fde4cf;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #f8f5fd;
+    }
+
+    tfoot, thead {
+        background-color: #cfc0ec;
+        font-weight: bold;
+    }
+
+    .columna-pasos, .columna-glosario {
+        flex: 1 1 340px;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-radius: 20px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+    }
+
+    .columna-pasos {
+        background-color: #fbe6ed;
+    }
+
+    .columna-glosario {
+        background-color: #e3effa;
+    }
+
+    .aviso-horizontal {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+
+    dt {
+        border-left: 5px solid #5995c9;
+        background-color: rgba(255, 255, 255, 0.65);
+        padding: 3px 0 3px 12px;
+        border-radius: 0 8px 8px 0;
+    }
+
+    footer {
+        background: linear-gradient(to bottom, #d7efe6, #e1eff9);
+        border-radius: 20px;
+        padding: 28px 32px;
+        box-shadow: 0 10px 26px rgba(38, 50, 56, 0.07);
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    footer p {
+        flex: 1;
+        text-align: center;
+    }
+
+    /*
+        1. Cálculo de anchos en .contenedor-bonos: Descontando el padding lateral de .zona-bonos
+        (2 × 32px = 64px sobre 1140px) y los dos huecos gap de 24px (48px), ¿cuánto mide exactamente
+        cada tarjeta lateral y cuánto mide la tarjeta central destacada?
+        
+            RESPUESTA: 
+            Si el ancho total es 1140px y le restamos 64px de padding y 48px de gap, nos quedan 1028px
+            para las tarjetas. La tarjeta central destacada ocupa 2/4 del total: 514px, mientras que
+            las tarjetas laterales ocupan 1/4 del total: 257px.
+            
+            Si descontamos el padding lateral de .zona-bonos (2 × 32px = 64px sobre 1140px) y los dos huecos gap de 24px (48px), el ancho total disponible para las tarjetas es de 1028px. La tarjeta central destacada tiene un ancho de 2/4 del total, es decir, 514px, mientras que cada tarjeta lateral tiene un ancho de 1/4 del total, es decir, 257px.
+
+
+        2. Listas HTML: ¿En qué se diferencian semánticamente las tres listas que has usado
+        (<ul> en menú/bonos, <ol> en pasos de inscripción y <dl> en guía de espacios)?
+
+            RESPUESTA:
+            Las <ul> son listas para elementos sin un orden específico.
+            Las <ol> son listas ordenadas que indican una secuencia o pasos a seguir.
+            Las <dl> son listas de definición utilizadas para emparejar términos con sus descripciones.
+
+        3. Ejes en Flexbox: ¿Por qué en .columna-pasos usamos justify-content: space-between con
+        flex-direction: column y qué efecto produce sobre .aviso-horizontal?
+
+            RESPUESTA:
+            Con estas propiedades distribuimos el espacio verticalmente entre los hijos de .columna-pasos.
+            Esto hace que el primer elemento de la lista de pasos se alinee en la parte superior y
+            el aviso-horizontal se alinee en la parte inferior, dejando espacio libre entre ellos.
+
+
+        4. Adaptabilidad: Al reducir el ancho de la ventana por debajo de 900px, ¿qué contenedor
+        salta antes a dos líneas: .contenedor-bonos o .zona-info? ¿Por qué?
+
+            RESPUESTA:
+            Primero salta .contenedor-bonos porque la suma de los anchos mínimos de sus hijos (250px + 320px + 250px = 820px)
+            es mayor que el ancho mínimo de los hijos de .zona-info (340px + 340px = 680px).
+
+        */
+</style>
 
 </html>
