@@ -1,0 +1,191 @@
+<!--
+EXAMEN Recuperación RA 02
+Módulo: Lenguaje de Marcas
+
+Nombre de Alumno: Raymond José Escobar Gallego
+Profesor: Secundino González
+-->
+
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>TechLab DAW - Raymond Escobar</title>
+    </head>
+    <body>
+        <header>
+        <!-- Encabezado de la web -->
+                <h1>TechLab DAW — Gestión de Talleres</h1>
+                    <nav>
+                        <ul>
+                            <li><a href="#horarios">Horarios</a></li>
+                            <li><a href="#inscripcion">Inscripción</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </nav>
+        </header>
+
+        <main>
+            <div id="contenedor_superior">
+                <section id="horarios">
+                    <h2>Próximos Talleres</h2>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Hora</th>
+                                    <th scope="col">Lunes</th>
+                                    <th scope="col">Martes</th>
+                                    <th scope="col">Miércoles</th>
+                                    <th scope="col">Jueves</th>
+                                    <th scope="col">Viernes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="destacado">8:00 a 9:00</td>
+                                    <td>Prompts</td>
+                                    <td>MySQL</td>
+                                    <td>IntelliJ</td>
+                                    <td>HTML/CSS</td>
+                                    <td>JavaScript</td>
+                                </tr>
+                                <tr>
+                                    <td class="destacado">9:00 a 10:00</td>
+                                    <td>MySQL</td>
+                                    <td>HTML/CSS</td>
+                                    <td>JavaScript</td>
+                                    <td>GitHub</td>
+                                    <td>Rust</td>
+                                </tr>
+                                <tr>
+                                    <td class="destacado">10:00 a 11:00</td>
+                                    <td>Python</td>
+                                    <td>MariaDB</td>
+                                    <td>GitHub</td>
+                                    <td>Claude IA</td>
+                                    <td>Prompts</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <br>
+                </section>
+
+                <section id="inscripcion">
+                    <h2>Formulario de Inscripción</h2>
+                    <form method="post" action="archivo.php">
+                        <fieldset>
+                            <label for="nombre">Nombre completo</label><br>
+                            <input id="nombre" type="text">
+                            <br>
+                            <label for="correo" required>Correo electrónico:</label><br>
+                            <input type="email" id="correo"><br>
+                            <br>
+                            <label for="taller">Taller</label>
+                            <select id="taller" name="taller"><br>
+                                <option value="JavaScript">JavaScript</option>
+                                <option value="GitHub">GitHub</option>
+                                <option value="Python">Python</option>
+                                <option value="Prompts">Prompts</option>
+                            </select>
+                            <br><br>
+                            <input type="radio" id="turno_manana" name="turno" value="manana">
+                            <label for="turno_manana" class="texto_normal">Mañana</label>
+                            <input type="radio" id="turno_tarde" name="turno" value="tarde">
+                            <label for="turno_tarde" class="texto_normal">Tarde</label>
+                            <br><br>
+                            <input type="checkbox" id="casilla" name="acepta" required>
+                            <label for="casilla" class="texto_normal">Acepto los términos y condiciones</label>
+                            <br><br>
+                            <button type="submit">Enviar formulario</button>
+                        </fieldset>
+                    </form>
+                </section>
+            </div>
+        </main>
+        <footer>
+        <!-- Pie de página de la web -->
+            <p>Departamento de Informática - 1º DAW (2026)</p>
+            <p>|</p>
+            <p>Contacto: <a href="mailto:techlab@centrofp.es">techlab@centrofp.es</a></p>
+        </footer>
+    </body>
+    <style>
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        header, footer, thead, button {
+            background-color: #1b365d;
+            color: white;
+        }
+
+        li a {
+            color: #e67e22;
+        }
+        ul, a {
+            text-decoration: none;
+            list-style: none;
+            color: #e67e22;
+            margin: 10px;
+        }
+
+        table {
+            border-collapse: collapse;
+            border: #1b365d 2px inset;
+        }
+
+        td {
+            border: #6b92c9 1px solid;
+            background-color: white;
+            text-align: center;
+        }
+
+        th {
+            border: #ffffff 1px solid;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .destacado {
+            font-weight: bold;
+        }
+
+
+        /*  FLEXBOX   */
+
+        header {
+            display: flex; 
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            flex-direction: row;
+        }
+
+        #contenedor_superior {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        #horarios, #inscripcion {
+            width: 100%;
+            flex-grow: 1;
+        }
+
+        footer {
+            display: flex; 
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        </style>
+ </html>
